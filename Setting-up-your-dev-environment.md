@@ -14,6 +14,6 @@ In order to run this project locally, you will have
 At this point, you should have a local database ready to go. You can test out the API by doing the following:
 
 1. Create a new `config` directory in the project, and create three new files inside of it: `dev.env`, `prod.env`, and `test.env`.
-2. In each file, add the following two environment variables: ```PRISMA_SECRET```, and ```JWT_SECRET```.
-3. Assign each variable with a value for the `dev` and `test` files, you can use a password generator to make them. Ensure that they are different values for each file. You can get the secrets for the `prod` file by asking a lead developer.
+2. In each file, add the following an environment variable called ```JWT_SECRET```.
+3. Assign the secret a value for the `dev` and `test` files, you can use a password generator to make them. Ensure that they are different values for each file. You can get the secrets for the `prod` file by asking a lead developer.
 4. Run `yarn dev`. When the console tells you the server is up, go to `http://localhost:4000/` to view the GraphQL playground
